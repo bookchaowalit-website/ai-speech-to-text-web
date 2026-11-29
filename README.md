@@ -4,7 +4,7 @@ A one-take dictation page over the browser's own Web Speech API: start, stop, wa
 update, copy or clear it. No transcription service or key of its own; works where the browser ships
 `SpeechRecognition` (Chrome, Edge).
 
-Live: https://speech-to-text.bookchaowalit.com (deployed by Vercel CLI; it can lag `main`, see `PRODUCT.md`).
+Live: https://speech-to-text.bookchaowalit.com (Git-linked, a push to `main` starts a deploy; see `PRODUCT.md`).
 
 ## What it does not do
 

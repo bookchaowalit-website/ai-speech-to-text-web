@@ -34,11 +34,9 @@ A portfolio visitor on Chrome or Edge who wants to see one take of live dictatio
 ## Live URL and deploy state
 
 - Live: https://speech-to-text.bookchaowalit.com (HTTP 200 on 2026-10-23).
-- The Vercel project `bookchaowalit-speech-to-text-frontend` is deployed only by CLI. Its last production deploy is
-  the CVE patch (2026-10-23, CLI, commit c17717b). Its Git link names the old repository
-  `bookchaowalit/bookchaowalit-speech-to-text-frontend`, so a push to `main` does not deploy: the L2 work (tests,
-  Sentry, truthful MCP route) stays undeployed until the owner reconnects Vercel Git to this repository (owner
-  action D9). `NEXT_PUBLIC_SENTRY_DSN` is already set on the Vercel project (Sentry project `ai-speech-to-text-web`,
+- The Vercel project `bookchaowalit-speech-to-text-frontend` is Git-linked to `bookchaowalit-website/ai-speech-to-text-web`, production branch `main`, so a push to `main` starts a production deploy (production updates once the build succeeds)
+  (verified 2026-11-28 via the Vercel API); production was at `main` HEAD ef00f09 (Git-sourced deploy) on that date. CI and the Vercel deploy run separately.
+- `NEXT_PUBLIC_SENTRY_DSN` is already set on the Vercel project (Sentry project `ai-speech-to-text-web`,
   org `personal-yu0`).
 
 ## Boundaries
